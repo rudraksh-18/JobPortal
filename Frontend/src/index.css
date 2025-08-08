@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base{
+    body{
+        background-color:white;
+    }
+}
+.slick-slide>div{
+  margin:0px;
+}
+.my-carouse.slick-dots li button{
+    width:20px;
+    height: 30px;
+}
+
